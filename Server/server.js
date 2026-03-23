@@ -13,6 +13,10 @@ app.use(express.json());
  * Example input:
  *   ["src/index.js", "src/components/App.jsx", "public/index.html"]
  */
+app.get("/", (req, res) => {
+  res.send("Server is working 🚀");
+});
+
 function buildTreeFromPaths(paths) {
   const root = {
     name: "root",
